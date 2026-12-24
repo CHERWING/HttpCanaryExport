@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HttpCanary 历史导出</string>
+    <string name="xposed_description">在 HttpCanary 历史记录列表里左右滑动某一行，导出那一次抓包为 HAR + JSON 到 Download/HttpCanaryExport/</string>
+</resources>
